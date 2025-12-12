@@ -1,0 +1,57 @@
+{
+    "navbar":{
+        "employee-portal" : "Employee-portal",
+       "employee list":"Employee-List" ,
+       "medical details" : "Medical Details",
+       "employee charts"  : "Employee Charts",
+       "settings":"Settings"
+    },
+
+    "employee-list":{
+        "id" : "ID",
+        "name" : "Name🔼",
+        "email":"Email🔼",
+        "contactNumber":"Contact Number",
+        "companyName" : "Company Name🔼",
+        "actionButton" : "Action Buttons",
+        "addUser"  : "➕Add User",
+        "searchName" : "Search by name",
+        "searchEmail" : "Search by email",
+        "searchCompany" : "Search by Company"
+    },
+    "edit-employee":{
+      "name" : "Name",
+        "email":"Email",
+        "contactNumber":"Contact Number",
+        "companyName" : "Company Name",
+        "closeBtn" : "Close",
+        "updateBtn" : "Update",
+        "addBtn" : "Add",
+        "enterName": "enter the name",
+        "enterEmail": "enter the email",
+        "entercontactNumber": "enter the contactNumber",
+        "enterCompany": "enter the CompanyName"
+    } ,
+    "medical-details":{
+       "dependents" : "Total Dependents",
+       "id" : "ID",
+       "policy" : "Policy Name",
+       "numberDependents" : "No. of Dependents",
+       "salary" : "Salary",
+       "claimedAmount" : "Claimed Amount",
+       "maxAmount" : "Policy Max Amount",
+       "balance" : "Balance Left",
+       "edit" :"Edit Medical Details" ,
+       "addEmployee" : "Add Employee",
+       "medical-details" : "Medical-details"
+    },
+  "edit-medical":{
+  "policy" : "Policy Name",
+   "dependents" : "No. of dependents",
+   "claimedAmount" : "Claimed Amount",
+   "salary" : "Salary",
+   "close" : "Close",
+   "edit" : "Edit",
+   "add" : "Add"
+}
+}

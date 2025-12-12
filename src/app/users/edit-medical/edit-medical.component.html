@@ -1,0 +1,23 @@
+
+<div class="Maindiv">
+   
+<form #userForm="ngForm" (ngSubmit)="addUser(userForm.value)">
+   <label>{{'edit-medical.policy'| translate}}</label>
+   <input type="text"  [placeholder]="'edit-medical.policy' | translate" name="policyName" [ngModel]="selectedUser?.policyName"> 
+
+   <label>{{'edit-medical.dependents'| translate}}</label>
+   <input type="number"  [placeholder]="'edit-medical.dependents' | translate" name="numberOfDependents" [ngModel]="selectedUser?.numberOfDependents">
+
+   <label>{{'edit-medical.claimedAmount'| translate}}</label>
+   <input type="number"  [placeholder]="'edit-medical.claimedAmount' | translate" name="claimedAmount" [ngModel]="selectedUser?.claimedAmount">
+  
+   <label>{{'edit-medical.salary'| translate}}</label>
+   <input type="number" [placeholder]="'edit-medical.salary' | translate" name="salary" [ngModel]="selectedUser?.salary">
+   
+
+   <div class="btnDiv">
+    <button type="button" (click)="goback()" class="closeBtn">{{'edit-medical.close'| translate}}</button>
+   <button type="submit" class="updateBtn">{{mid ? ('edit-medical.edit'|translate) : ('edit-medical.add'|translate)}}</button></div>
+   
+</form>
+</div>

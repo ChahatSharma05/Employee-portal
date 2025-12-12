@@ -1,0 +1,32 @@
+<p>{{'medical-details.medical-details' | translate}}</p>
+<button routerLink="/medicalEmployees/edit">{{'medical-details.addEmployee' | translate}}</button>
+
+<h3>{{'medical-details.dependents' | translate}} : {{totalnoDependents}}</h3>
+<table>
+    <thead>
+        <tr>
+            <th>{{'medical-details.id' | translate}}</th>
+            <th>{{'medical-details.policy' | translate}}</th>
+            <th>{{'medical-details.numberDependents' | translate}}</th>
+            <th>{{'medical-details.salary' | translate}}</th>
+            <th>{{'medical-details.claimedAmount' | translate}}</th>
+            <th>{{'medical-details.maxAmount' | translate}}</th>
+            <th>{{'medical-details.balance' | translate}}</th>
+            <th>{{'medical-details.edit' | translate}}</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(medico of medicoEmployee;track medico.id){
+            <tr>
+                <td>{{medico.id}}</td>
+                <td style="text-align: left;">{{medico.policyName}}</td>
+                 <td>{{medico.numberOfDependents}}</td>
+                <td>{{medico.salary}}</td>
+                <td>{{medico.claimedAmount}}</td>
+                <td>{{medico.policyMaxAmount}}</td>
+                <td>{{medico.balanceLeft}}</td>
+               <td><button [routerLink]="['/medicalEmployees/edit',medico.id]" (click)="selectUser(medico.id)">✏️</button></td>
+            </tr>
+        }
+    </tbody>
+</table>

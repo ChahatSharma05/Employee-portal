@@ -1,0 +1,56 @@
+{
+  "navbar": {
+    "employee-portal": "Portal del Empleado",
+    "employee list": "Lista de Empleados",
+    "medical details": "Detalles Médicos",
+    "employee charts": "Gráficos de Empleados",
+    "settings": "Configuración"
+  },
+  "employee-list": {
+    "id": "ID",
+    "name": "Nombre🔼",
+    "email": "Correo Electrónico🔼",
+    "contactNumber": "Número de Contacto",
+    "companyName": "Nombre de la Empresa🔼",
+    "actionButton": "Botón de Acción",
+    "addUser": "➕Añadir Usuario",
+    "searchName": "Buscar por Nombre",
+    "searchEmail": "Buscar por Correo",
+    "searchCompany": "Buscar por Empresa"
+  },
+  "edit-employee": {
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "contactNumber": "Número de Contacto",
+    "companyName": "Nombre de la Empresa",
+    "closeBtn": "Cerrar",
+    "updateBtn": "Actualizar",
+    "addBtn": "Añadir",
+    "enterName": "Introduzca el nombre",
+    "enterEmail": "Introduzca el correo electrónico",
+    "entercontactNumber": "Introduzca el número de contacto",
+    "enterCompany": "Introduzca el nombre de la empresa"
+  },
+  "medical-details": {
+    "dependents": "Total de Dependientes",
+    "id": "ID",
+    "policy": "Nombre de la Póliza",
+    "numberDependents": "Número de Dependientes",
+    "salary": "Salario",
+    "claimedAmount": "Cantidad Reclamada",
+    "maxAmount": "Cantidad Máxima de la Póliza",
+    "balance": "Saldo Restante",
+    "edit": "Editar Detalles Médicos",
+    "addEmployee": "Añadir Empleado",
+    "medical-details": "Detalles Médicos"
+  },
+  "edit-medical": {
+    "policy": "Nombre de la Póliza",
+    "dependents": "Número de Dependientes",
+    "claimedAmount": "Cantidad Reclamada",
+    "salary": "Salario",
+    "close": "Cerrar",
+    "edit": "Editar",
+    "add": "Añadir"
+  }
+}

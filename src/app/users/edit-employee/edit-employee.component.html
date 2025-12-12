@@ -1,0 +1,20 @@
+<div class="Maindiv">
+   
+<form (ngSubmit)="saveChanges()">
+   <label>{{'edit-employee.name' | translate}}</label>
+   <input type="text" [(ngModel)]="name" name="name" [placeholder]="'edit-employee.enterName'|translate"> 
+
+   <label>{{'edit-employee.email' | translate}}</label>
+   <input type="email" [(ngModel)]="email" name="email"  [placeholder]="'edit-employee.enterEmail'|translate">
+
+   <label>{{'edit-employee.contactNumber' | translate}}</label>
+   <input type="text" [(ngModel)]="contactNumber" name="contactNumber"  [placeholder]="'edit-employee.entercontactNumber'|translate">
+
+   <label>{{'edit-employee.companyName' | translate}}</label>
+   <input type="text" [(ngModel)]="companyName" name="companyName"  [placeholder]="'edit-employee.enterCompany'|translate">
+   
+   <div class="btnDiv"><button type="button" (click)="back()" class="closeBtn">{{'edit-employee.closeBtn' | translate}}</button>
+   <button type="submit" class="updateBtn">{{id ? ('edit-employee.updateBtn' | translate) : ('edit-employee.addBtn' | translate)}}</button></div>
+   
+</form>
+</div>

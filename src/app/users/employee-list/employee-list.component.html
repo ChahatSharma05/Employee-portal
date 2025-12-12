@@ -1,0 +1,46 @@
+
+<div class="search-bar">
+<input type="text" [placeholder]="'employee-list.searchName' | translate" [(ngModel)]="nameSearch" (ngModelChange)="onSearchChanges()">
+<input type="email" [placeholder]="'employee-list.searchEmail' | translate"[(ngModel)]="emailSearch" (ngModelChange)="onSearchChanges()">
+<input type="text" [placeholder]="'employee-list.searchCompany' | translate" (ngModelChange)="onSearchChanges()">
+</div>
+
+@if(isLoading){
+    The Data is fetching...Please wait a while...
+}
+
+@if(errorMessage){
+    <div>We are very sorry,We can't fetch data right now ,Some Error has occured!</div>
+}
+<div class="container"><button [routerLink]="['/employees/add']" class="add">{{'employee-list.addUser' | translate}}</button></div>
+
+
+@if(!isLoading && !errorMessage){
+    <table>
+        <thead>
+            <tr>
+                <th (click)="sortEmployees('id')">{{'employee-list.id' | translate}}</th>
+                <th (click)="sortEmployees('name')">{{'employee-list.name' | translate}}</th>
+                <th (click)="sortEmployees('email')">{{'employee-list.email' | translate}} </th>
+                <th (click)="sortEmployees('contactNumber')">{{'employee-list.contactNumber' | translate}}</th>
+                <th (click)="sortEmployees('companyName')">{{'employee-list.companyName' | translate}}</th>
+                <th>{{'employee-list.actionButton' | translate}}</th>
+            </tr>
+        </thead>
+        <tbody>
+              
+                @for(emp of filteredEmployees;track emp.id){
+                <tr>
+                <td>{{emp.id}}</td>
+                <td>{{emp.name}}</td>
+                <td>{{emp.email}}</td>
+                <td>{{emp.contactNumber}}</td>
+                <td>{{emp.companyName}}</td>
+                <td><button [routerLink]="['/employees/edit',emp.id]" class="edit">✏️ </button>
+                <button (click)="deleteEmployees(emp.id)" class="delete">❌</button>
+                </td>
+                </tr>}
+     
+        </tbody>
+    </table>
+}

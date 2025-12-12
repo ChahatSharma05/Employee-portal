@@ -1,0 +1,56 @@
+{
+  "navbar": {
+    "employee-portal": "Portail Employé",
+    "employee list": "Liste des Employés",
+    "medical details": "Détails Médicaux",
+    "employee charts": "Graphiques des Employés",
+    "settings": "Paramètres"
+  },
+  "employee-list": {
+    "id": "ID",
+    "name": "Nom🔼",
+    "email": "Email🔼",
+    "contactNumber": "Numéro de Contact",
+    "companyName": "Nom de l’Entreprise🔼",
+    "actionButton": "Bouton d’Action",
+    "addUser": "➕Ajouter un Utilisateur",
+    "searchName": "Rechercher par Nom",
+    "searchEmail": "Rechercher par Email",
+    "searchCompany": "Rechercher par Entreprise"
+  },
+  "edit-employee": {
+    "name": "Nom",
+    "email": "Email",
+    "contactNumber": "Numéro de Contact",
+    "companyName": "Nom de l’Entreprise",
+    "closeBtn": "Fermer",
+    "updateBtn": "Mettre à Jour",
+    "addBtn": "Ajouter",
+    "enterName": "Entrez le nom",
+    "enterEmail": "Entrez l’email",
+    "entercontactNumber": "Entrez le numéro de contact",
+    "enterCompany": "Entrez le nom de l’entreprise"
+  },
+  "medical-details": {
+    "dependents": "Total des Personnes à Charge",
+    "id": "ID",
+    "policy": "Nom de la Police",
+    "numberDependents": "Nombre de Personnes à Charge",
+    "salary": "Salaire",
+    "claimedAmount": "Montant Réclamé",
+    "maxAmount": "Montant Maximal de la Police",
+    "balance": "Montant Restant",
+    "edit": "Modifier les Détails Médicaux",
+    "addEmployee": "Ajouter un Employé",
+    "medical-details": "Détails Médicaux"
+  },
+  "edit-medical": {
+    "policy": "Nom de la Police",
+    "dependents": "Nombre de Personnes à Charge",
+    "claimedAmount": "Montant Réclamé",
+    "salary": "Salaire",
+    "close": "Fermer",
+    "edit": "Modifier",
+    "add": "Ajouter"
+  }
+}

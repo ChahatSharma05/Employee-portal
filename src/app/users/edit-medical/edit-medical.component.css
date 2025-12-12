@@ -1,0 +1,121 @@
+form {
+    display: flex
+;
+    flex-direction: column;
+    margin-block: auto;
+}
+label {
+    margin-bottom: 0.6rem;
+    margin-top: 2rem;
+}
+
+
+input{
+    color: rgb(92, 94, 95);
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+.btnDiv {
+    margin-top: 1.5rem;
+    align-items: center;
+    align-content: center;
+    display: flex
+;
+    justify-content: right;
+}
+
+
+button{
+  
+    font-size: 2.3rem;
+    font-weight: lighter;
+    padding: 1.1rem;
+    border-radius: 10px;
+    border-style: none;
+    cursor: pointer;
+    margin-left: 2rem;
+}
+
+.Maindiv{
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: center;
+    border: 10px solid black;
+    /* width: fit-content; */
+    background-color: rgb(244, 244, 244);
+    border-radius: 10px;
+margin: 2rem auto;}
+
+
+form{
+    margin: 2rem;
+    width:100%;
+    margin-top:0rem;
+     margin-bottom:0.3rem
+}
+
+.updateBtn{
+    color:white;
+    background-color:rgb(124, 176, 211);
+}
+
+.updateBtn:hover{
+    background-color:rgb(183, 219, 244);
+}
+
+.closeBtn{
+    color:white;
+    background-color:rgb(156, 152, 152);
+    margin-right: 0rem;
+}
+.closeBtn:hover{
+    color:white;
+    background-color:rgb(212, 204, 204);
+}
+
+
+@media (max-width: 768px) {
+    .Maindiv {
+        width: 90%;
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    input {
+        font-size: 1.2rem;
+        padding: 0.4rem;
+    }
+
+    button {
+        font-size: 1.5rem;
+        padding: 0.8rem;
+        margin-left: 0;
+        margin-right: 1rem;
+    }
+
+    .btnDiv {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btnDiv button {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    label {
+        font-size: 1rem;
+    }
+
+    input {
+        font-size: 1rem;
+    }
+
+    button {
+        font-size: 1.2rem;
+    }
+}
